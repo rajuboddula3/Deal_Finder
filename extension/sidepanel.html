@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Deal Finder</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <h1>Deal Finder</h1>
+    <span id="model-tag">claude-haiku-5-5</span>
+  </header>
+
+  <details id="settings">
+    <summary>Settings</summary>
+    <label>Anthropic API key
+      <input id="api-key" type="password" autocomplete="off" placeholder="sk-ant-..." />
+    </label>
+    <label>Model
+      <select id="model">
+        <option value="claude-haiku-5-5">Claude Haiku 5.5</option>
+        <option value="claude-sonnet-5-5">Claude Sonnet 5.5</option>
+      </select>
+    </label>
+    <label>Effort
+      <select id="effort">
+        <option value="low">low (fastest)</option>
+        <option value="medium">medium</option>
+        <option value="high">high</option>
+      </select>
+    </label>
+    <label class="check"><input id="search-web" type="checkbox" checked /> Also search the web for the lowest price (about $0.01 per search)</label>
+    <button id="save">Save</button> <button id="check-key">Check key</button>
+    <p class="hint">The key is stored only in this browser (chrome.storage.local) and sent only to api.anthropic.com.</p>
+  </details>
+
+  <button id="find" class="primary">Find deal on this page</button>
+  <button id="stop" hidden>Stop</button>
+
+  <section id="status" aria-live="polite"></section>
+
+  <section id="stream-wrap" hidden>
+    <h2 id="stream-title">Streaming reply</h2>
+    <pre id="stream"></pre>
+  </section>
+
+  <section id="result" hidden></section>
+
+  <button id="price-btn" hidden>Search lowest price online</button>
+  <section id="price-wrap" hidden>
+    <h2>Lowest price online</h2>
+    <div id="price-status" aria-live="polite"></div>
+    <ul id="searches"></ul>
+    <pre id="price-stream" hidden></pre>
+    <div id="price-result"></div>
+  </section>
+  <footer id="metrics"></footer>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

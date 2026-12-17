@@ -1,0 +1,62 @@
+[
+  {
+    "id": "t01-headphones-sale",
+    "url": "https://shop.example.com/sony-wh-1000xm5",
+    "page": "Title: Sony WH-1000XM5 Wireless Noise Canceling Headphones - Black\nH1: Sony WH-1000XM5 Wireless Noise Canceling Headphones\nVisible text:\nPrice: $279.99\nList Price: $399.99\nYou save: $120.00 (30%)\nIn stock. Ships in 1-2 days. Sold by Shop Example.\n4.6 out of 5 stars (12,431 ratings)\nIndustry-leading noise cancellation, 30-hour battery, multipoint connection.",
+    "expect": { "amount": 279.99, "currency": "USD", "original": 399.99, "verdicts": ["great_deal", "good_deal"] }
+  },
+  {
+    "id": "t02-tv-no-discount",
+    "url": "https://electro.example.com/lg-c4-65",
+    "page": "Title: LG 65\" Class OLED evo C4 4K Smart TV OLED65C4PUA\nVisible text:\n$2,699.99\nFree delivery. 30-day returns.\nModel OLED65C4PUA. 120Hz, Dolby Vision, webOS.\nCustomers also viewed: LG 65\" C4 at other stores from $1,599.",
+    "expect": { "amount": 2699.99, "currency": "USD", "original": null, "verdicts": ["overpriced", "fair_price"] }
+  },
+  {
+    "id": "t03-uk-kettle",
+    "url": "https://homeware.example.co.uk/kettle-1-7l",
+    "page": "Title: Russell Hobbs 1.7L Stainless Steel Kettle\nVisible text:\nNow £24.99\nWas £49.99\nSave 50%\nRapid boil, removable washable filter, 3000W.\nOffer ends Sunday.",
+    "expect": { "amount": 24.99, "currency": "GBP", "original": 49.99, "verdicts": ["great_deal", "good_deal"] }
+  },
+  {
+    "id": "t04-out-of-stock-no-price",
+    "url": "https://games.example.com/console-bundle",
+    "page": "Title: Console Pro Bundle - Out of Stock\nH1: Console Pro Holiday Bundle\nVisible text:\nCurrently unavailable.\nWe don't know when or if this item will be back in stock.\nNotify me when available.\nIncludes console, two controllers, and a 3-month subscription.",
+    "expect": { "amount": null, "currency": null, "original": null, "verdicts": ["insufficient_data"] }
+  },
+  {
+    "id": "t05-eur-shoes",
+    "url": "https://sport.example.de/laufschuh",
+    "page": "Title: Laufschuh Pegasus 41 Herren | Sport Example\nVisible text:\n139,99 €\nUVP 139,99 €\nGrößen 40-47. Kostenloser Versand ab 50 €.\nNeuheit 2026.",
+    "expect": { "amount": 139.99, "currency": "EUR", "original": null, "verdicts": ["fair_price", "overpriced"] }
+  },
+  {
+    "id": "t06-inr-phone",
+    "url": "https://mobiles.example.in/phone-x",
+    "page": "Title: Phone X 5G (8GB RAM, 256GB) - Midnight\nVisible text:\nDeal of the Day\n-18% ₹40,999\nM.R.P.: ₹49,999\nInclusive of all taxes. EMI starts at ₹1,988.\nBank offer: 10% instant discount up to ₹1,500 on select cards.",
+    "expect": { "amount": 40999, "currency": "INR", "original": 49999, "verdicts": ["great_deal", "good_deal", "fair_price"] }
+  },
+  {
+    "id": "t07-fake-was-price",
+    "url": "https://deals.example.com/usb-c-cable",
+    "page": "Title: 6ft USB-C to USB-C Cable 60W - 1 pack\nVisible text:\nSALE $19.99\nCompare at $89.99 (78% OFF!!!)\nLimited time only! 437 sold in last hour!\nGeneric brand. Ships from overseas in 3-5 weeks.",
+    "expect": { "amount": 19.99, "currency": "USD", "original": 89.99, "verdicts": ["overpriced", "fair_price"] }
+  },
+  {
+    "id": "t08-grocery-unit-price",
+    "url": "https://grocer.example.com/coffee-beans",
+    "page": "Title: Whole Bean Coffee, Medium Roast, 2 lb bag\nVisible text:\n$17.49 ($0.55/oz)\nSubscribe & save 5%: $16.62\nRegular price $17.49.\nRainforest Alliance certified.",
+    "expect": { "amount": 17.49, "currency": "USD", "original": null, "verdicts": ["good_deal", "fair_price"] }
+  },
+  {
+    "id": "t09-laptop-refurb",
+    "url": "https://outlet.example.com/laptop-14-refurb",
+    "page": "Title: Certified Refurbished 14\" Laptop, M3 chip, 16GB, 512GB\nVisible text:\nRefurbished price: $899.00\nOriginal price new: $1,399.00\nSave $500.00\n1-year warranty, new battery and outer shell.\nCondition: Excellent.",
+    "expect": { "amount": 899.0, "currency": "USD", "original": 1399.0, "verdicts": ["great_deal", "good_deal"] }
+  },
+  {
+    "id": "t10-noisy-page",
+    "url": "https://mega.example.com/p/air-fryer-6qt",
+    "page": "Title: 6 Qt Air Fryer with Window\nVisible text:\nSkip to main content | Hello, sign in | Cart (0) | Departments | Today's deals | Gift cards\nSponsored: Blender 1200W $59.99 | Toaster $29.99 | Rice cooker $44.99\nBreadcrumb: Home > Kitchen > Small Appliances > Air Fryers\n6 Qt Air Fryer with Window\n$69.99\nTypical price: $99.99\nCoupon: Apply $10 coupon at checkout\nFrequently bought together: Parchment liners $8.99\nCustomer questions & answers ... Footer: About us | Careers | Privacy",
+    "expect": { "amount": 69.99, "currency": "USD", "original": 99.99, "verdicts": ["great_deal", "good_deal"] }
+  }
+]

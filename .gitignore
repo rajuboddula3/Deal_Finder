@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Secrets (keep the template)
+.env
+.env.*
+!.env.example
+
+# Tool ignore files
+.ignore
+
+# Benchmark output
+bench/results/*.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Packaged extension builds
+*.zip
+*.crx
+*.pem
+
+# Coverage / caches
+coverage/
+.nyc_output/
+.cache/
+.eslintcache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,7 @@
+[
+  { "id": "s01-sony-xm5", "product": { "name": "Sony WH-1000XM5 Wireless Noise Canceling Headphones", "brand": "Sony", "category": "Headphones" }, "pagePrice": 399.99, "pageCurrency": "USD" },
+  { "id": "s02-airpods-pro-2", "product": { "name": "Apple AirPods Pro 2 with USB-C MagSafe case", "brand": "Apple", "category": "Earbuds" }, "pagePrice": 249.0, "pageCurrency": "USD" },
+  { "id": "s03-kindle-paperwhite", "product": { "name": "Kindle Paperwhite 16GB (12th generation)", "brand": "Amazon", "category": "E-reader" }, "pagePrice": 159.99, "pageCurrency": "USD" },
+  { "id": "s04-russell-hobbs-kettle-uk", "product": { "name": "Russell Hobbs 1.7L stainless steel electric kettle", "brand": "Russell Hobbs", "category": "Kettle" }, "pagePrice": 24.99, "pageCurrency": "GBP" },
+  { "id": "s05-instant-pot-duo-6qt", "product": { "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6 Quart", "brand": "Instant Pot", "category": "Pressure cooker" }, "pagePrice": 99.99, "pageCurrency": "USD" }
+]
